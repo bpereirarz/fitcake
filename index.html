@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bolos fitness artesanais, saborosos e feitos para sua rotina. Confira nossos sabores e faça seu pedido.">
+  <title>FitBolo — Bolos Fitness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">Feito para encaixar no seu treino, na sua rotina e no seu prazer. 💚</div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#inicio" class="logo" aria-label="FitBolo início"><span>FIT</span>BOLO</a>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#produtos">Produtos</a>
+        <a href="#beneficios">Por que FitBolo?</a>
+        <a href="#como-funciona">Como pedir</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="cart-btn" id="openCart" aria-label="Abrir carrinho">
+        Carrinho <span id="cartCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#produtos">Produtos</a>
+    <a href="#beneficios">Por que FitBolo?</a>
+    <a href="#como-funciona">Como pedir</a>
+    <a href="#contato">Contato</a>
+  </div>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">FIT • SABOR • PRATICIDADE</div>
+          <h1>Seu bolo favorito. <span>Do seu jeito.</span></h1>
+          <p>Bolos fitness com ingredientes selecionados, sabores marcantes e opções para diferentes objetivos da sua rotina.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#produtos">Ver sabores</a>
+            <a class="btn btn-secondary" href="#como-funciona">Como funciona</a>
+          </div>
+          <div class="trust-row">
+            <div><strong>100%</strong><span>artesanal</span></div>
+            <div><strong>+10</strong><span>sabores</span></div>
+            <div><strong>24h</strong><span>pedido antecipado</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-badge">Mais pedido</div>
+          <div class="cake-visual chocolate">
+            <div class="cake-top">🍰</div>
+          </div>
+          <div class="hero-card-content">
+            <span class="mini-label">Destaque da semana</span>
+            <h3>Chocolate Fit</h3>
+            <p>Textura macia, cobertura leve e sabor intenso.</p>
+            <div class="hero-card-bottom"><strong>R$ 39,90</strong><button class="mini-add" data-product="1">+ adicionar</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" id="beneficios">
+      <div class="container">
+        <div class="section-heading compact"><span class="section-kicker">POR QUE A FITBOLO</span><h2>Feito para vender mais <span>sem complicar</span></h2></div>
+        <div class="benefits-grid">
+          <article><div class="icon">🥥</div><h3>Ingredientes selecionados</h3><p>Receitas pensadas para entregar sabor, textura e praticidade.</p></article>
+          <article><div class="icon">⚡</div><h3>Pedido rápido</h3><p>Escolha, adicione ao carrinho e finalize o pedido em poucos passos.</p></article>
+          <article><div class="icon">🎯</div><h3>Opções para sua rotina</h3><p>Sabores e tamanhos variados para diferentes momentos do dia.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="produtos">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker">CATÁLOGO</span><h2>Escolha seu <span>favorito</span></h2></div>
+          <div class="catalog-tools">
+            <label class="search"><span>⌕</span><input type="search" id="searchInput" placeholder="Buscar sabor..."></label>
+            <select id="categoryFilter" aria-label="Filtrar por categoria">
+              <option value="all">Todos</option>
+              <option value="chocolate">Chocolate</option>
+              <option value="frutas">Frutas</option>
+              <option value="proteico">Proteico</option>
+            </select>
+          </div>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section promo">
+      <div class="container promo-box">
+        <div><span class="section-kicker">COMBO DA SEMANA</span><h2>Leve 3, pague <span>2</span> em sabores selecionados.</h2><p>Uma opção para montar seu estoque da semana ou compartilhar.</p></div>
+        <a class="btn btn-light" href="#produtos">Montar combo</a>
+      </div>
+    </section>
+
+    <section class="section how" id="como-funciona">
+      <div class="container">
+        <div class="section-heading compact"><span class="section-kicker">COMO PEDIR</span><h2>Do clique até a <span>sua mesa</span></h2></div>
+        <div class="steps">
+          <div class="step"><span>01</span><h3>Escolha</h3><p>Selecione seus sabores e quantidades.</p></div>
+          <div class="step"><span>02</span><h3>Confira</h3><p>Revise o carrinho e informe seus dados.</p></div>
+          <div class="step"><span>03</span><h3>Finalize</h3><p>Envie o pedido e combine a entrega/retirada.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container contact-grid">
+        <div><span class="section-kicker">FALE COM A GENTE</span><h2>Quer tirar uma dúvida?</h2><p>Atenda seus clientes pelo WhatsApp e mantenha o processo de compra simples.</p><a class="btn btn-primary" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+        <form class="contact-form" id="contactForm">
+          <label>Nome<input required type="text" name="nome" placeholder="Seu nome"></label>
+          <label>Telefone<input required type="tel" name="telefone" placeholder="(00) 00000-0000"></label>
+          <label>Mensagem<textarea required name="mensagem" rows="4" placeholder="Como podemos ajudar?"></textarea></label>
+          <button class="btn btn-dark" type="submit">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a href="#inicio" class="logo"><span>FIT</span>BOLO</a><p>© 2026 FitBolo. Bolos fitness artesanais.</p><a href="#produtos">Comprar agora →</a></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Carrinho de compras">
+    <div class="cart-header"><div><span class="section-kicker">SEU PEDIDO</span><h3>Carrinho</h3></div><button id="closeCart" aria-label="Fechar carrinho">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn btn-primary full" id="checkoutBtn">Finalizar pedido</button>
+      <small>Pagamento pode ser combinado após o envio do pedido.</small>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
